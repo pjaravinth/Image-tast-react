@@ -1,0 +1,23 @@
+.Images{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,15fr));
+    gap: 20px;
+    padding: 20px;
+    background-color: grey;
+}
+.Images p{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: larger;
+}
+.picture{
+    border: solid black 1px;
+    padding: 10px;
+    text-align: center;
+    background-color:bisque;
+}
+.picture img{
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+}
+
